@@ -21,5 +21,5 @@ To see what else I'm working on, checkout my [homepage](https://github.com/caleb
 
 ## 📜 References:
 Here is a list of references and documentation used in the creation of this project:
- - [Oat v2 Language Specifications](oat_specs.pdf)
+ - [Oat v2 Language Specifications](language_specs.pdf)
  - [Example Oat Typechecking Derivation](example_derivation.pdf)
